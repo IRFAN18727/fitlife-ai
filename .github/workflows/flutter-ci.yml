@@ -1,0 +1,40 @@
+name: Flutter CI
+
+on:
+  push:
+    branches: [main, dev]
+    paths:
+      - 'mobile/**'
+      - '.github/workflows/flutter-ci.yml'
+  pull_request:
+    branches: [main, dev]
+    paths:
+      - 'mobile/**'
+
+jobs:
+  test-and-build-flutter:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: mobile
+    steps:
+      - uses: actions/checkout@v4
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.27.4'
+          channel: 'stable'
+          cache: true
+      - name: Ensure Android Gradle scaffold exists
+        run: |
+          if [ ! -f android/gradlew ]; then
+            flutter create --platforms=android --project-name fitlife_ai --org com.fitlifeai /tmp/flutter_scaffold
+            cp -rn /tmp/flutter_scaffold/android .
+          fi
+      - name: Install packages
+        run: flutter pub get
+      - name: Analyze Dart code
+        run: flutter analyze
+      - name: Run widget & unit tests
+        run: flutter test
+      - name: Build Android debug APK
+        run: flutter build apk --debug
