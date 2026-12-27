@@ -120,6 +120,12 @@ void main() {
     await tester.pumpAndSettle();
 
     expect(find.text('Personalize FitLife AI'), findsOneWidget);
+    expect(find.text('Name / Display Name'), findsOneWidget);
+    await tester.scrollUntilVisible(
+      find.text('Generate My Plan'),
+      300,
+      scrollable: find.byType(Scrollable).first,
+    );
     expect(find.text('Generate My Plan'), findsOneWidget);
   });
 
