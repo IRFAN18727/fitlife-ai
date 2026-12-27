@@ -21,7 +21,7 @@ router = APIRouter(tags=["health"])
 
 ROADMAP_MODULES = [
     ModuleStatusItem(stage=1, name="Architecture & Foundation", status="active", completion_percent=100),
-    ModuleStatusItem(stage=2, name="Auth & User Profiles", status="planned", completion_percent=0),
+    ModuleStatusItem(stage=2, name="Auth & User Profiles", status="active", completion_percent=100),
     ModuleStatusItem(stage=3, name="Indian Nutrition Engine", status="planned", completion_percent=0),
     ModuleStatusItem(stage=4, name="Tracking & Gap Detection", status="planned", completion_percent=0),
     ModuleStatusItem(stage=5, name="Smart Workout Engine", status="planned", completion_percent=0),
@@ -73,7 +73,7 @@ def get_system_modules(
 ) -> SystemModulesResponse:
     """Return current stage readiness and non-sensitive capability flags."""
     return SystemModulesResponse(
-        current_stage=1,
+        current_stage=2,
         ai_configured=bool(settings.gemini_api_key.strip()),
         modules=ROADMAP_MODULES,
     )
