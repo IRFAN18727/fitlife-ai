@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../auth/models/auth_models.dart';
-import '../../auth/providers/auth_provider.dart';
+import 'package:fitlife_ai/features/auth/models/auth_models.dart';
+import 'package:fitlife_ai/features/auth/providers/auth_provider.dart';
 
 class OnboardingScreen extends ConsumerStatefulWidget {
   const OnboardingScreen({super.key});
@@ -191,7 +191,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             ),
             const SizedBox(height: 12),
             DropdownButtonFormField<String>(
-              initialValue: _sex,
+              value: _sex,
               decoration: const InputDecoration(
                 labelText: 'Biological Sex (for BMR formula)',
                 border: OutlineInputBorder(),
@@ -205,7 +205,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             ),
             const SizedBox(height: 12),
             DropdownButtonFormField<String>(
-              initialValue: _goal,
+              value: _goal,
               decoration: const InputDecoration(labelText: 'Fitness Goal', border: OutlineInputBorder()),
               items: const [
                 DropdownMenuItem(value: 'weight_gain', child: Text('Weight Gain')),
@@ -218,7 +218,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             ),
             const SizedBox(height: 12),
             DropdownButtonFormField<String>(
-              initialValue: _activity,
+              value: _activity,
               decoration: const InputDecoration(labelText: 'Activity Level', border: OutlineInputBorder()),
               items: const [
                 DropdownMenuItem(value: 'sedentary', child: Text('Sedentary (desk job)')),
@@ -234,7 +234,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
               children: [
                 Expanded(
                   child: DropdownButtonFormField<String>(
-                    initialValue: _experience,
+                    value: _experience,
                     decoration: const InputDecoration(labelText: 'Experience', border: OutlineInputBorder()),
                     items: const [
                       DropdownMenuItem(value: 'beginner', child: Text('Beginner')),
@@ -247,7 +247,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
                 const SizedBox(width: 12),
                 Expanded(
                   child: DropdownButtonFormField<int>(
-                    initialValue: _workoutDays,
+                    value: _workoutDays,
                     decoration: const InputDecoration(labelText: 'Workout Days / Wk', border: OutlineInputBorder()),
                     items: [2, 3, 4, 5, 6]
                         .map((d) => DropdownMenuItem(value: d, child: Text('$d days')))
@@ -259,7 +259,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             ),
             const SizedBox(height: 12),
             DropdownButtonFormField<String>(
-              initialValue: _diet,
+              value: _diet,
               decoration: const InputDecoration(labelText: 'Dietary Preference', border: OutlineInputBorder()),
               items: const [
                 DropdownMenuItem(value: 'vegetarian', child: Text('Vegetarian')),
@@ -291,7 +291,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
               children: [
                 Expanded(
                   child: DropdownButtonFormField<String>(
-                    initialValue: _language,
+                    value: _language,
                     decoration: const InputDecoration(labelText: 'Language', border: OutlineInputBorder()),
                     items: const [
                       DropdownMenuItem(value: 'en', child: Text('English')),
@@ -316,7 +316,7 @@ class _OnboardingScreenState extends ConsumerState<OnboardingScreen> {
             ),
             const SizedBox(height: 12),
             DropdownButtonFormField<String>(
-              initialValue: _location,
+              value: _location,
               decoration: const InputDecoration(labelText: 'Workout Preference', border: OutlineInputBorder()),
               items: const [
                 DropdownMenuItem(value: 'home', child: Text('Home')),

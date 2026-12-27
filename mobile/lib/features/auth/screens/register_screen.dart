@@ -107,7 +107,7 @@ class _RegisterScreenState extends ConsumerState<RegisterScreen> {
                     ),
                     const SizedBox(height: 16),
                     DropdownButtonFormField<AppLanguage>(
-                      initialValue: _selectedLang,
+                      value: _selectedLang,
                       decoration: const InputDecoration(
                         labelText: 'Preferred Language',
                         border: OutlineInputBorder(),

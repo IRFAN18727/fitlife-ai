@@ -3,9 +3,9 @@ import 'dart:convert';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../../app/theme.dart';
-import '../../../core/l10n/app_localizations.dart';
-import '../../auth/providers/auth_provider.dart';
+import 'package:fitlife_ai/app/theme.dart';
+import 'package:fitlife_ai/core/l10n/app_localizations.dart';
+import 'package:fitlife_ai/features/auth/providers/auth_provider.dart';
 
 class ProfileScreen extends ConsumerWidget {
   const ProfileScreen({super.key});
@@ -48,7 +48,7 @@ class ProfileScreen extends ConsumerWidget {
                 ),
                 const SizedBox(height: 8),
                 DropdownButtonFormField<String>(
-                  initialValue: selectedGoal,
+                  value: selectedGoal,
                   decoration: const InputDecoration(labelText: 'Fitness Goal'),
                   items: const [
                     DropdownMenuItem(value: 'weight_gain', child: Text('Weight Gain')),
@@ -64,7 +64,7 @@ class ProfileScreen extends ConsumerWidget {
                 ),
                 const SizedBox(height: 8),
                 DropdownButtonFormField<String>(
-                  initialValue: selectedDiet,
+                  value: selectedDiet,
                   decoration: const InputDecoration(labelText: 'Dietary Preference'),
                   items: const [
                     DropdownMenuItem(value: 'vegetarian', child: Text('Vegetarian')),
@@ -77,7 +77,7 @@ class ProfileScreen extends ConsumerWidget {
                 ),
                 const SizedBox(height: 8),
                 DropdownButtonFormField<int>(
-                  initialValue: selectedDays,
+                  value: selectedDays,
                   decoration: const InputDecoration(labelText: 'Workout Days / Week'),
                   items: [2, 3, 4, 5, 6]
                       .map((d) => DropdownMenuItem(value: d, child: Text('$d days')))

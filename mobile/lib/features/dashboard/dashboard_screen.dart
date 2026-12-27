@@ -1,10 +1,10 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import '../../../core/l10n/app_localizations.dart';
-import '../../../core/network/api_client.dart';
-import '../../../shared/widgets/status_views.dart';
-import '../../auth/providers/auth_provider.dart';
+import 'package:fitlife_ai/core/l10n/app_localizations.dart';
+import 'package:fitlife_ai/core/network/api_client.dart';
+import 'package:fitlife_ai/features/auth/providers/auth_provider.dart';
+import 'package:fitlife_ai/shared/widgets/status_views.dart';
 
 class DashboardScreen extends ConsumerWidget {
   const DashboardScreen({super.key});
