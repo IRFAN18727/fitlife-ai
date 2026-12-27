@@ -20,7 +20,7 @@ See [docs/architecture.md](docs/architecture.md), [docs/database-schema.md](docs
 
 ## Current Stage
 
-- **Stage 1: Architecture and Foundation** (Active)
+- **Stage 2: Authentication and User Profiles** (Completed)
 - See [DEVELOPMENT_PROGRESS.md](DEVELOPMENT_PROGRESS.md) and [CHANGELOG.md](CHANGELOG.md) for milestone tracking.
 
 ---

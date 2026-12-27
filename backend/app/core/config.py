@@ -32,6 +32,9 @@ class Settings(BaseSettings):
     jwt_algorithm: str = "HS256"
     access_token_expire_minutes: int = 30
     refresh_token_expire_days: int = 7
+    rate_limit_enabled: bool = True
+    auth_rate_limit_per_minute: int = 20
+    policy_version: str = "2026.12"
 
     gemini_api_key: str = ""
     gemini_model: str = "gemini-2.5-flash-lite"
