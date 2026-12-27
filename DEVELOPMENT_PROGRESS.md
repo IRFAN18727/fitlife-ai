@@ -2,7 +2,7 @@
 
 | Stage | Name | Status | Notes |
 |---|---|---|---|
-| 1 | Architecture and Foundation | Completed (Local Flutter Build Deferred) | GitHub repo, docs, CI workflows, FastAPI + Alembic + SQLite validated, React + Vite Admin validated, Flutter source & tests ready (awaiting local Flutter/Android SDK for local APK check; GitHub Actions `flutter-ci.yml` configured) |
+| 1 | Architecture and Foundation | Completed | GitHub repo `IRFAN18727/fitlife-ai`, docs, CI workflows, FastAPI + Alembic + SQLite validated locally & in CI, React + Vite Admin validated locally & in CI, Flutter source + tests + Android debug APK validated in GitHub Actions `Flutter CI` (local Flutter/Android SDK not yet installed on workstation) |
 | 2 | Authentication and User Profiles | Pending | Next stage |
 | 3 | Nutrition Engine | Pending | ICMR-NIN + Open Food Facts + Indian recipes |
 | 4 | Tracking Engine | Pending | BMR/TDEE, macros/micros, water, weight, gaps |
